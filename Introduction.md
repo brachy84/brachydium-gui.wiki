@@ -57,4 +57,4 @@ public class TestBlockEntity extends BlockEntityWithGui {
     }
 }
 ```
-The result looks like this
+Your BlockEntity doesn't need to extend `BlockEntityWithGui`, but it needs to implement `UIHolder` and you need to create a custom `UIFactory` and register it
